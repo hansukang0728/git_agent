@@ -3,7 +3,7 @@
 ## 기본 형식
 
 ```
-[type](<scope>): <subject>
+[type]([<scope>]): <subject>
 
 [body]
 
